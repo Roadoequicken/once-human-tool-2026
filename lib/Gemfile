@@ -1,0 +1,5 @@
+# once-human-tool-2026 gems (build b8rg-55175e)
+source "https://rubygems.org"
+
+gem "rake"
+# k5ru-b1f6
