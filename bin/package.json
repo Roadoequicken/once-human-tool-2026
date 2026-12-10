@@ -1,0 +1,10 @@
+{
+  "name": "once-human-tool-2026",
+  "version": "0.1.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node report.js"
+  },
+  "rev": "w63p-018f"
+}
