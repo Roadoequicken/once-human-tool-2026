@@ -1,0 +1,8 @@
+# b8rg-55175e
+__pycache__/
+node_modules/
+.bundle/
+*.egg-info/
+tmp/
+*.out
+# wpcb-88e3
