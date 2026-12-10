@@ -1,0 +1,3 @@
+# runtime pins for once-human-tool-2026 (b8rg-55175e)
+click>=8,<9
+# kw9p-d169
